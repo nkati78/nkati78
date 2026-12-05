@@ -2,7 +2,7 @@
 
 **Product Manager** by trade, **options trader** by conviction, and lately an **algorithmic trading tinkerer** by curiosity. I spend my days turning fuzzy ideas into shipped products, and my evenings turning market hypotheses into code, then letting the data tell me which ones were wrong (most of them, so far).
 
-Options are where I started and where I've been most successful: defined-risk spreads, premium selling, and positions built around a clear thesis on direction, volatility and time. Trading options teaches you to think in probabilities and to respect theta, and that habit shapes how I approach everything else here.
+Options are where I started my trading journey and where I've been most successful: defined-risk spreads, premium selling, and positions built around a clear thesis on direction, volatility and time. Trading options teaches you to think in probabilities and to respect theta, and that habit shapes how I approach everything else here.
 
 These days I'm exploring:
 
