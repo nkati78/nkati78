@@ -2,8 +2,11 @@
 
 **Product Manager** by trade, **options trader** by conviction, and lately an **algorithmic trading tinkerer** by curiosity. I spend my days turning fuzzy ideas into shipped products, and my evenings turning market hypotheses into code, then letting the data tell me which ones were wrong (most of them, so far).
 
-These days I'm exploring two things:
+Options are where I started and where I've been most successful: defined-risk spreads, premium selling, and positions built around a clear thesis on direction, volatility and time. Trading options teaches you to think in probabilities and to respect theta, and that habit shapes how I approach everything else here.
 
+These days I'm exploring:
+
+- 🎯 **Options strategy:** structuring trades around a thesis, managing risk with spreads and position sizing, and backtesting the ideas before trusting them.
 - 📈 **Algorithmic trading:** building systematic strategies, testing them with honest backtests, and paper trading before any real money gets involved.
 - 🤖 **AI in the trading loop:** using Claude and MCP servers to analyze markets and accounts, while keeping actual trading decisions in tested code.
 
