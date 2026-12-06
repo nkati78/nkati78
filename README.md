@@ -6,7 +6,7 @@ Options are where I started my trading journey and where I've been most successf
 
 These days I'm exploring:
 
-- 🎯 **Options strategy:** structuring trades around a thesis, managing risk with spreads and position sizing, and backtesting the ideas before trusting them.
+- 🎯 **Systematic options trading:** taking what I do by hand and making it programmatic. Rules that buy calls and puts (and, next, sell premium) on SPY and QQQ, backtested on minute-level option data, then paper traded, with no discretion in the loop.
 - 📈 **Algorithmic trading:** building systematic strategies, testing them with honest backtests, and paper trading before any real money gets involved.
 - 🤖 **AI in the trading loop:** using Claude and MCP servers to analyze markets and accounts, while keeping actual trading decisions in tested code.
 
@@ -14,7 +14,7 @@ These days I'm exploring:
 
 | Project | What it is |
 |---|---|
-| [**Ultralisk**](https://github.com/nkati78/Ultralisk) | A quant trading system in Python: a daily pre-market pipeline plus an intraday loop on live prices, with backtests on real historical data and a research process built to keep me honest (hypotheses written down before testing, every trial logged). Connected to Alpaca, with an MCP server so Claude can read the account. |
+| [**Ultralisk**](https://github.com/nkati78/Ultralisk) | A quant trading system in Python, now focused on **options**: systematic SPY/QQQ options strategies with a 1-minute options backtester, expiry-day rules built in, and paper trading of single legs and spreads on Alpaca. Its stock/ETF side (intraday strategies, backtests on ten years of real data) stays alongside, kept separate. A research process built to keep me honest: hypotheses written down before testing, every trial logged, a holdout opened only once. |
 | [**PaperThesis**](https://github.com/nkati78/paper-thesis-app) | A paper-trading platform for testing trade ideas without the tuition fees: web app, a Go matching engine, and a simulated market feed. |
 | [**ThesisLab**](https://github.com/nkati78/ThesisLab) | An options backtesting tool: covered calls, protective puts, iron condors, straddles and verticals against historical data. |
 
