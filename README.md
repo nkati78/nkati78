@@ -33,4 +33,4 @@ These days I'm exploring:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nicholas-kati)
 [![Email](https://img.shields.io/badge/Email-nkati%40comcast.net-EA4335?logo=gmail&logoColor=white)](mailto:nkati@comcast.net)
 
-Based in Chicago. Happy to talk product, options, or why your backtest looks too good to be true.
+Based in Chicago. Happy to talk product, trading, economics and the markets!
