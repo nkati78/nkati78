@@ -7,14 +7,14 @@ Options are where I started my trading journey and where I've been most successf
 These days I'm exploring:
 
 - 🎯 **Systematic options trading:** taking what I do by hand and making it programmatic. Rules that buy calls and puts (and, next, sell premium) on SPY and QQQ, backtested on minute-level option data, then paper traded, with no discretion in the loop.
-- 📈 **Algorithmic trading:** building systematic strategies, testing them with honest backtests, and paper trading before any real money gets involved.
+- 📈 **Algorithmic trading:** building systematic strategies, testing them with honest backtests, and paper trading before any real money gets involved. The current one, **Tidewater**, rides intraday breakouts in the Nasdaq-100 and holds overnight; it survived ten years of backtests and an untouched holdout, and is now paper trading on a 3x leveraged ETF on its way to real money.
 - 🤖 **AI in the trading loop:** using Claude and MCP servers to analyze markets and accounts, while keeping actual trading decisions in tested code.
 
 ## What I'm building
 
 | Project | What it is |
 |---|---|
-| [**Ultralisk**](https://github.com/nkati78/Ultralisk) | A quant trading system in Python, now focused on **options**: systematic SPY/QQQ options strategies with a 1-minute options backtester, expiry-day rules built in, and paper trading of single legs and spreads on Alpaca. Its stock/ETF side (intraday strategies, backtests on ten years of real data) stays alongside, kept separate. A research process built to keep me honest: hypotheses written down before testing, every trial logged, a holdout opened only once. |
+| [**Ultralisk**](https://github.com/nkati78/Ultralisk) | A quant trading system in Python with two sides kept apart. **Stocks/ETFs:** intraday strategies backtested on ten years of minute-level data and traded unattended every day; the live strategy, Tidewater, is paper trading on Alpaca, with a TradeStation connection built for real money. **Options:** systematic SPY/QQQ strategies with a 1-minute options backtester, expiry-day rules built in, and paper trading of single legs and spreads. A research process built to keep me honest: hypotheses written down before testing, every trial logged, a holdout opened only once. |
 | [**PaperThesis**](https://github.com/nkati78/paper-thesis-app) | A paper-trading platform for testing trade ideas without the tuition fees: web app, a Go matching engine, and a simulated market feed. |
 | [**ThesisLab**](https://github.com/nkati78/ThesisLab) | An options backtesting tool: covered calls, protective puts, iron condors, straddles and verticals against historical data. |
 
@@ -25,8 +25,11 @@ These days I'm exploring:
 ![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white)
 ![Alpaca](https://img.shields.io/badge/Alpaca-FFD700?logoColor=black)
+![TradeStation](https://img.shields.io/badge/TradeStation-0089CF?logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?logo=anthropic&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?logo=modelcontextprotocol&logoColor=white)
 
 ## Say hi
 
