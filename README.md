@@ -6,7 +6,6 @@ Options are where I started my trading journey and where I've been most successf
 
 These days I'm exploring:
 
-- 🎯 **Systematic options trading:** taking what I do by hand and making it programmatic. Rules that buy calls and puts (and, next, sell premium) on SPY and QQQ, backtested on minute-level option data, then paper traded, with no discretion in the loop.
 - 📈 **Algorithmic trading:** building systematic strategies, testing them with honest backtests, and paper trading before any real money gets involved. The current one, **Tidewater**, rides intraday breakouts in the Nasdaq-100 and holds overnight; it survived ten years of backtests and an untouched holdout, and is now paper trading on a 3x leveraged ETF on its way to real money.
 - 🤖 **AI in the trading loop:** using Claude and MCP servers to analyze markets and accounts, while keeping actual trading decisions in tested code.
 
