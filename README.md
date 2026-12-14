@@ -2,7 +2,7 @@
 
 **Product Manager** by trade, **options trader** by conviction, and lately an **algorithmic trading tinkerer** by curiosity. I spend my days turning fuzzy ideas into shipped products, and my evenings turning market hypotheses into code, then letting the data tell me which ones were wrong (hint: its most of them).
 
-Options are where I started my trading journey and where I've been most successful: defined-risk spreads, premium selling, and positions built around a clear thesis on direction, volatility and time. Trading options teaches you to think in probabilities and to respect theta, and that habit shapes how I approach everything else here.
+Options are where I started my trading journey and where I've been most successful: defined-risk spreads, premium selling, and positions built around a clear thesis on direction, volatility and time. Trading options teaches you to think in probabilities and to respect theta, and that habit shapes how I approach everything else here. It also keeps me in tune with the world: economics, macro events and politics all move the markets I trade, so following them closely is part of the job.
 
 These days I'm exploring:
 
@@ -14,7 +14,7 @@ These days I'm exploring:
 
 | Project | What it is |
 |---|---|
-| [**Ultralisk**](https://github.com/nkati78/Ultralisk) | A quant trading system in Python with two sides kept apart. **Stocks/ETFs:** intraday strategies backtested on ten years of minute-level data and traded unattended every day; the live strategy, Tidewater, is paper trading on Alpaca, with a TradeStation connection built for real money. **Options:** systematic SPY/QQQ strategies with a 1-minute options backtester, expiry-day rules built in, and paper trading of single legs and spreads. A research process built to keep me honest: hypotheses written down before testing, every trial logged, a holdout opened only once. |
+| [**Ultralisk**](https://github.com/nkati78/Ultralisk) | A quant trading system in Python, built on an honest research process: hypotheses written down before testing, every trial logged.<br><br>**Stocks & ETFs:** intraday strategies backtested on ten years of minute data. Tidewater trades unattended every day on paper, heading to real money.<br><br>**Options:** systematic SPY/QQQ strategies with a minute-level options backtester and paper trading. |
 | [**PaperThesis**](https://github.com/nkati78/paper-thesis-app) | A paper-trading platform for testing trade ideas without the tuition fees: web app, a Go matching engine, and a simulated market feed. |
 | [**ThesisLab**](https://github.com/nkati78/ThesisLab) | An options backtesting tool: covered calls, protective puts, iron condors, straddles and verticals against historical data. |
 
