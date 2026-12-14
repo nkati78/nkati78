@@ -14,7 +14,7 @@ These days I'm exploring:
 | Project | What it is |
 |---|---|
 | [**Ultralisk**](https://github.com/nkati78/Ultralisk) | A quant trading system in Python, built on an honest research process: hypotheses written down before testing, every trial logged.<br><br>**Stocks & ETFs:** intraday strategies backtested on ten years of minute data. Tidewater trades unattended every day on paper, heading to real money.<br><br>**Options:** systematic SPY/QQQ strategies with a minute-level options backtester and paper trading. |
-| [**PaperThesis**](https://github.com/nkati78/paper-thesis-app) | A paper-trading platform for testing trade ideas without the tuition fees: web app, a Go matching engine, and a simulated market feed. |
+| [**PaperThesis**](https://github.com/nkati78/paper-thesis-app) | What if the stock market was a game? Competitions, leaderboards, daily quests, BattlePass progression all in one spot. Wall Street's a game. We just made it playable.  |
 | [**ThesisLab**](https://github.com/nkati78/ThesisLab) | An options backtesting tool: covered calls, protective puts, iron condors, straddles and verticals against historical data. |
 
 ## Toolbox
