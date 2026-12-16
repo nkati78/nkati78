@@ -6,14 +6,14 @@ Options are where I started my trading journey and where I've been most successf
 
 These days I'm exploring:
 
-- 📈 **Algorithmic trading:** building systematic strategies, testing them with honest backtests, and paper trading before any real money gets involved. The current one, **Tidewater**, rides intraday breakouts in the Nasdaq-100 and holds overnight; it survived ten years of backtests and an untouched holdout, and is now paper trading on a 3x leveraged ETF on its way to real money.
+- 📈 **Algorithmic trading:** building systematic strategies, testing them with honest backtests, and paper trading before any real money gets involved. The current one, `ultralisk_strategy`, rides intraday breakouts in the Nasdaq-100 through a 3x leveraged ETF and holds overnight, selling before the open; it survived ten years of backtests and an untouched holdout, is paper trading every day, and is about to go live with real money.
 - 🤖 **AI in the trading loop:** using Claude and MCP servers to analyze markets and accounts, while keeping actual trading decisions in tested code.
 
 ## What I'm building
 
 | Project | What it is |
 |---|---|
-| [**Ultralisk**](https://github.com/nkati78/Ultralisk) | A quant trading system in Python, built on an honest research process: hypotheses written down before testing, every trial logged.<br><br>**Stocks & ETFs:** intraday strategies backtested on ten years of minute data. Tidewater trades unattended every day on paper, heading to real money.<br><br>**Options:** systematic SPY/QQQ strategies with a minute-level options backtester and paper trading. |
+| [**Ultralisk**](https://github.com/nkati78/Ultralisk) | `ultralisk`, a quant trading engine in Python, built on an honest research process: hypotheses written down before testing, every trial logged.<br><br>**Stocks & ETFs:** intraday strategies backtested on ten years of minute data. The `ultralisk_*` strategies trade unattended every day on paper, with real money at TradeStation next.<br><br>**Options:** systematic SPY/QQQ strategies with a minute-level options backtester and paper trading. |
 | [**PaperThesis**](https://github.com/nkati78/paper-thesis-app) | What if the stock market was a game? Competitions, leaderboards, daily quests, BattlePass progression all in one spot. Wall Street's a game. We just made it playable.  |
 | [**ThesisLab**](https://github.com/nkati78/ThesisLab) | An options backtesting tool: covered calls, protective puts, iron condors, straddles and verticals against historical data. |
 
