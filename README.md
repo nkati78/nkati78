@@ -1,6 +1,6 @@
 # Hi, I'm Nick 👋
 
-**Product Manager** by trade, **options trader** by conviction, and lately an **algorithmic trading tinkerer** by curiosity. I spend my days turning fuzzy ideas into shipped products, and my evenings turning market hypotheses into code, then letting the data tell me which ones were wrong (it's most of them).
+Product manager. Options and Algo trader. I write code to find out which of my trading ideas actually work.
 
 Options are where I started my trading journey and where I've been most successful: defined-risk spreads, premium selling, and positions built around a clear thesis on direction, volatility and time. Trading options teaches you to think in probabilities and to respect theta, and that habit shapes how I approach everything else here. It also keeps me in tune with the world: economics, macro events and politics all move the markets I trade, so following them closely is part of the job.
 
