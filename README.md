@@ -6,7 +6,7 @@ Options are where I started my trading journey and where I've been most successf
 
 These days I'm exploring:
 
-- 📈 **Algorithmic trading:** building systematic strategies, testing them with honest backtests, and paper trading before any real money gets involved. The current one, `ultralisk_strategy`, rides intraday breakouts in the Nasdaq-100 through a 3x leveraged ETF and holds overnight, selling before the open; it survived ten years of backtests and an untouched holdout, is paper trading every day, and is about to go live with real money.
+- 📈 **Algorithmic trading:** building systematic strategies, testing them with honest backtests and paper trading before any real money gets involved. The current one, `ultralisk_strategy`, has survived ten years of backtests and an untouched holdout, is paper trading every day, and is about to go live with real money.
 - 🤖 **AI in the trading loop:** using Claude and MCP servers to analyze markets and accounts, while keeping actual trading decisions in tested code.
 
 ## What I'm building
