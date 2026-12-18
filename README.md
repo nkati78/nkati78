@@ -1,21 +1,20 @@
 # Hi, I'm Nick 👋
 
-Product manager. Options and Algo trader. I write code to find out which of my trading ideas actually work.
+Product manager and options trader. I write code to find out which of my trading ideas actually hold up.
 
-Options are where I started my trading journey and where I've been most successful: defined-risk spreads, premium selling, and positions built around a clear thesis on direction, volatility and time. Trading options teaches you to think in probabilities and to respect theta, and that habit shapes how I approach everything else here. It also keeps me in tune with the world: economics, macro events and politics all move the markets I trade, so following them closely is part of the job.
+I started with options and it's still where I do best: defined-risk spreads, selling premium, and positions built around a view on direction, volatility and time. Options teach you to think in probabilities and respect theta, and that carries into everything I build here. They also mean following economics, macro and politics closely, since all of it moves what I trade.
 
-These days I'm exploring:
+## What I'm working on
 
-- 📈 **Algorithmic trading:** building systematic strategies, testing them with honest backtests and paper trading before any real money gets involved. `ultralisk_strategy` has beaten SPY over more than ten years of backtests, is paper trading every day, and is about to go live with real money.
-- 🤖 **AI in the trading loop:** using Claude and MCP servers to analyze markets and accounts, while keeping actual trading decisions in tested code.
+Most of my time goes into Ultralisk, a quant trading engine in Python. Every strategy idea is written down before it's tested, and every backtest is logged, including the ones that fail. The live strategy, `ultralisk_strategy`, trades real money every day after beating SPY over ten-plus years of backtests and a stretch of paper trading.
 
-## What I'm building
+I use Claude and MCP servers to dig through markets and accounts, but the trading decisions stay in tested code.
 
 | Project | What it is |
 |---|---|
-| [**Ultralisk**](https://github.com/nkati78/Ultralisk) | `ultralisk`, a quant trading engine in Python, built on an honest research process: hypotheses written down before testing, every trial logged.<br><br>**Stocks & ETFs:** intraday strategies backtested on ten years of minute data. The `ultralisk_*` strategies trade unattended every day on paper, with real money at TradeStation next.<br><br>**Options:** systematic SPY/QQQ strategies with a minute-level options backtester and paper trading. |
-| [**PaperThesis**](https://github.com/nkati78/paper-thesis-app) | What if the stock market was a game? Competitions, leaderboards, daily quests, BattlePass progression all in one spot. Wall Street's a game. We just made it playable.  |
-| [**ThesisLab**](https://github.com/nkati78/ThesisLab) | An options backtesting tool: covered calls, protective puts, iron condors, straddles and verticals against historical data. |
+| [**Ultralisk**](https://github.com/nkati78/Ultralisk) | Quant trading engine in Python. Stock and ETF strategies backtested on ten years of minute data, with `ultralisk_strategy` trading live. Also a minute-level options backtester for SPY and QQQ. |
+| [**PaperThesis**](https://github.com/nkati78/paper-thesis-app) | The stock market as a game: competitions, leaderboards, daily quests and BattlePass progression. |
+| [**ThesisLab**](https://github.com/nkati78/ThesisLab) | Options backtesting: covered calls, protective puts, iron condors, straddles and verticals on historical data. |
 
 ## Toolbox
 
@@ -35,4 +34,4 @@ These days I'm exploring:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nicholas-kati)
 [![Email](https://img.shields.io/badge/Email-nkati%40comcast.net-EA4335?logo=gmail&logoColor=white)](mailto:nkati@comcast.net)
 
-Based in Chicago. Happy to talk product, trading, economics and the markets!
+I'm in Chicago. Always up for talking product, trading or markets.
