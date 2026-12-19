@@ -6,13 +6,13 @@ I started with options and it's still where I do best: defined-risk spreads, sel
 
 ## What I'm working on
 
-Most of my time goes into Ultralisk, a quant trading engine in Python. Every strategy idea is written down before it's tested, and every backtest is logged, including the ones that fail. The live strategy, `ultralisk_strategy`, trades real money every day after beating SPY over ten-plus years of minute-level backtests and a stretch of paper trading.
+Most of my time goes into Ultralisk, a quant trading engine in Python. Every strategy idea is written down before it's tested, and every backtest is logged, including the ones that fail. The live strategy, `ultralisk_strat`, beat SPY over ten-plus years of minute-level backtests, went through paper and simulated trading, and is now moving to real money.
 
 I use Claude and MCP servers to dig through markets and accounts, but the trading decisions stay in tested code.
 
 | Project | What it is |
 |---|---|
-| [**Ultralisk**](https://github.com/nkati78/Ultralisk) | Quant trading engine in Python. Stock and ETF strategies backtested on ten years of minute data, with `ultralisk_strategy` trading live. Also a minute-level options backtester for SPY and QQQ. |
+| [**Ultralisk**](https://github.com/nkati78/Ultralisk) | Quant trading engine in Python. Stock and ETF strategies backtested on ten years of minute data, with `ultralisk_strat` going live. Also a minute-level options backtester for SPY and QQQ. |
 | [**PaperThesis**](https://github.com/nkati78/paper-thesis-app) | The stock market as a game: competitions, leaderboards, daily quests and BattlePass progression. |
 | [**ThesisLab**](https://github.com/nkati78/ThesisLab) | Options backtesting: covered calls, protective puts, iron condors, straddles and verticals on historical data. |
 
