@@ -12,7 +12,7 @@ I use Claude and MCP servers to dig through markets and accounts, but the tradin
 
 | Project | What it is |
 |---|---|
-| [**Ultralisk**](https://github.com/nkati78/Ultralisk) | Quant trading engine in Python. Stock and ETF strategies backtested on ten years of minute data, with `ultralisk_strat` trading live. Also a minute-level options backtester for SPY and QQQ. |
+| [**Ultralisk**](https://github.com/nkati78/Ultralisk) | Quant trading engine in Python. Stock and ETF strategies backtested on 10+ years of minute data, with `ultralisk_strat` trading live. Also a minute-level options backtester for SPY and QQQ. |
 | [**PaperThesis**](https://github.com/nkati78/paper-thesis-app) | The stock market as a game: competitions, leaderboards, daily quests and BattlePass progression. |
 | [**ThesisLab**](https://github.com/nkati78/ThesisLab) | Options backtesting: covered calls, protective puts, iron condors, straddles and verticals on historical data. |
 
