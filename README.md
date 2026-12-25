@@ -6,7 +6,7 @@ I started with options and it's still where I do best: defined-risk spreads, sel
 
 ## What I'm working on
 
-Most of my time goes into ultralisk, a quant trading engine in Python. Every strategy idea is written down before it's tested, and every backtest is logged, including the ones that fail. Over 100 variants of the algorithm have been tested so far. `ultralisk_strat`, trades real money every day after beating SPY over 10+ years of minute-level backtests and a stretch of paper trading.
+Most of my time goes into `ultralisk`, a quant trading engine in Python. Every strategy idea is written down before it's tested, and every backtest is logged, including the ones that fail. Over 100 variants of the algorithm have been tested so far. `ultralisk_strat`, trades real money every day after beating SPY over 10+ years of minute-level backtests and a stretch of paper trading.
 
 I use Claude and MCP servers to dig through markets and accounts, but the trading decisions stay in tested code.
 
