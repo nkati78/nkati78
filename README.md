@@ -10,6 +10,8 @@ Most of my time goes into `ultralisk`, a trading engine I'm building in Python. 
 
 It took over 100 variants to get to the one I run now, `ultralisk_strat`. It beats SPY over 10+ years of backtests. Next up is seeing whether it holds up live.
 
+I use Claude and MCP servers to dig through markets and accounts.
+
 | Project | What it is |
 |---|---|
 | [**Ultralisk**](https://github.com/nkati78/Ultralisk) | Quant trading engine in Python. Stock and ETF strategies backtested on 10+ years of minute data, with `ultralisk_strat` trading live. Also a minute-level options backtester for SPY and QQQ. |
