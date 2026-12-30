@@ -6,9 +6,9 @@ I started with options and it's still where I do best: defined-risk spreads, sel
 
 ## What I'm working on
 
-Most of my time goes into `ultralisk`, a quant trading engine in Python. Every strategy idea is written down before it's tested, and every backtest is logged, including the ones that fail. Over 100 variants of the algorithm have been tested so far. `ultralisk_strat` trades every day after beating SPY over 10+ years of minute-level backtests and a stretch of paper trading.
+Most of my time goes into `ultralisk`, a trading engine I'm building in Python. It watches QQQ through the day, and when the price breaks out of its normal range, it trades the move in TQQQ, long or short.
 
-I use Claude and MCP servers to dig through markets and accounts, but the trading decisions stay in tested code.
+It took over 100 variants to get to the one I run now, `ultralisk_strat`. It beats SPY over 10+ years of backtests. Next up is seeing whether it holds up live.
 
 | Project | What it is |
 |---|---|
@@ -25,7 +25,7 @@ I use Claude and MCP servers to dig through markets and accounts, but the tradin
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white)
 ![Alpaca](https://img.shields.io/badge/Alpaca-FFD700?logoColor=black)
-![TradeStation](https://img.shields.io/badge/TradeStation-0089CF?logoColor=white)
+![Schwab](https://img.shields.io/badge/Schwab-00A0DF?logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?logo=anthropic&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-000000?logo=modelcontextprotocol&logoColor=white)
 
